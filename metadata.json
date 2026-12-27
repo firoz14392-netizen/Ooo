@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix Ai GF - Ready to use",
+  "description": "hey mera naam junnu hai,\n\nType here to search\n\nExplore the App\n\ni am yoyr craetor",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
